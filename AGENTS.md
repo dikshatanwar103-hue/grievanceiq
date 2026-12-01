@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep workflows frontend-only and hold user-created preventive actions in shared in-memory state until a real data integration is requested, so the prototype does not introduce backend behavior or fabricated operational records.
