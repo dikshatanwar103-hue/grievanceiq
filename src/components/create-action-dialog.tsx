@@ -144,7 +144,7 @@ export function CreateActionDialog({ label = "Create action" }: { label?: string
           <div className="space-y-1.5">
             <label className="text-sm font-medium">Priority</label>
             <Select
-              value={form.priority || undefined}
+              value={form.priority}
               onValueChange={(priority) => setForm((current) => ({ ...current, priority }))}
               required
             >
